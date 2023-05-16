@@ -8,7 +8,7 @@ Welcome to the CloudKosmos wiki!
 
 4. [Basics of Networking & Internet Part 2](https://github.com/de1ng/SpeedOBits-Internet/wiki/2.-Basics-of-Networking-&-Internet)
 
-5. [Linux Basic Part 1] (https://kodekloud.com/courses/the-linux-basics-course/)
+5. [Linux Basic Part 1](https://kodekloud.com/courses/the-linux-basics-course/)
 
 6. [Linux Lab Part 2](https://kodekloud.com/courses/lab-linux-tutorial/)
 
