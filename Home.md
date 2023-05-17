@@ -15,5 +15,6 @@ Welcome to the CloudKosmos wiki!
 7. [Linux Lab Challenge Part 3](https://kodekloud.com/courses/linux-challenges/)
 
 8. [What is Cloud Computing? | AWS Series](https://www.youtube.com/watch?v=XKw2cyfvXRs&list=PLjVLYmrlmjGfhrXt_Kb6liQh2yzkcaPMi)
+AWS GCP Azure
 
 9. [GPT-4 - How does it work, and how do I build apps with it? - CS50 Tech Talk](https://www.youtube.com/watch?v=vw-KWfKwvTQ) 
